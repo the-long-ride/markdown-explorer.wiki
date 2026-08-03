@@ -4,6 +4,7 @@
 
 * Improve performance for large workspaces.
 * Improve search in multiple opening workspaces
+* Make font in keyboard shortcuts section in setting modal easier to read.
 
 ## Planned Features
 
