@@ -4,7 +4,7 @@
 
 * Migrate `CascadiaCode` to use `JetBrain` Mono font as default for displaying code. 
 * Enhance mermaid diagram rendering.
-
+* Custom font by user (Desktop app only).
 
 ## Planned Features
 
