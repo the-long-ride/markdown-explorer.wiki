@@ -1,10 +1,14 @@
 # Roadmap & Future Work
 
+***
+
 ## Current Focus
 
 * Migrate `CascadiaCode` to use `JetBrain` Mono font as default for displaying code. 
 * Enhance mermaid diagram rendering.
 * Custom font by user (Desktop app only).
+
+***
 
 ## Planned Features
 
@@ -25,12 +29,15 @@
 ### UX
 * Reading Progress Memory — restore the exact scroll position, collapsed headings, and active tab for every document.
 * Image and Media Gallery — browse every image, video, audio file, and diagram referenced by the workspace.
-## Contribution
-* Link Preview Popovers — preview internal documents, headings, images, and external pages without leaving the current file.
-* Add copy image/ diagram to clipboard
 
 ### Exporting:
 * Export Center — batch-export documents or folders to HTML, PDF, DOCX, EPUB, or a static website (using current Markdown Explorer theme and layout for visual)..
 * Export documentation to HTML or PDF 
+
+***
+
+## Contribution
+* Link Preview Popovers — preview internal documents, headings, images, and external pages without leaving the current file.
+* Add copy image/ diagram to clipboard
 
 Suggestions, bug reports, and feature requests are welcome through GitHub Issues.
