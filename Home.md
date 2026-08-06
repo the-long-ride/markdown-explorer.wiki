@@ -34,6 +34,8 @@
 * Export Center — batch-export documents or folders to HTML, PDF, DOCX, EPUB, or a static website (using current Markdown Explorer theme and layout for visual)..
 * Export documentation to HTML or PDF 
 
+### Editor:
+* Allow Markdown explorer now can edit markdown files.
 ***
 
 ## Contribution
