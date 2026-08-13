@@ -4,20 +4,18 @@
 
 ## Current Focus
 
-* Migrate `CascadiaCode` to use `JetBrain` Mono font as default for displaying code. 
 * Enhance mermaid diagram rendering.
-* Custom font by user (Desktop app only).
+* More chart type for data table, `csv` and `tsv`.
+* Show/ hide columns in data table/ csv/ tsv in preview mode.
+* Split Document View — open two Markdown files side by side for comparison and cross-reference.
 
 ***
 
 ## Planned Features
 
 ### Visualization
-* More chart type for data table, `csv` and `tsv`.
-* Show/ hide columns in data table/ csv/ tsv in preview mode.
 * Presentation Mode — convert Markdown headings into full-screen slides with speaker notes and export options.
 * Git History and Diff Viewer — compare document revisions, inspect changes, and read older version.
-* Split Document View — open two Markdown files side by side for comparison and cross-reference.
 
 ### Inspector
 * Broken-Link Inspector — detect missing files, invalid anchors, missing images, and unreachable external links.
