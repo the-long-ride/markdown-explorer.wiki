@@ -4,10 +4,11 @@
 
 ## Current Focus
 
-* Enhance mermaid diagram rendering.
-* More chart type for data table, `csv` and `tsv`.
-* Show/ hide columns in data table/ csv/ tsv in preview mode.
+* Reading Progress Memory — restore the exact scroll position, collapsed headings, and active tab for every document.
 * Split Document View — open two Markdown files side by side for comparison and cross-reference.
+* Export Center — batch-export documents or folders to HTML, PDF, DOCX, EPUB, or a static website (using current Markdown Explorer theme and layout for visual)..
+* Export documentation to HTML or PDF 
+* Image and Media Gallery — browse every image, video, audio file, and diagram referenced by the workspace.
 
 ***
 
@@ -23,14 +24,6 @@
 * Duplicate Content Finder — identify duplicate files, repeated sections, and nearly identical notes.
 * Backlinks and Knowledge Graph — show which files reference the current document and visualize connections between notes.
 * Document Relationships Panel — detect related files using shared links, tags, headings, filenames, and repeated terminology -> also ranking them
-
-### UX
-* Reading Progress Memory — restore the exact scroll position, collapsed headings, and active tab for every document.
-* Image and Media Gallery — browse every image, video, audio file, and diagram referenced by the workspace.
-
-### Exporting:
-* Export Center — batch-export documents or folders to HTML, PDF, DOCX, EPUB, or a static website (using current Markdown Explorer theme and layout for visual)..
-* Export documentation to HTML or PDF 
 
 ### Editor:
 * Allow Markdown explorer now can edit markdown files.
